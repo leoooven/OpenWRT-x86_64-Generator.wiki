@@ -12,7 +12,6 @@ luci > theme
 + luci-theme-material  
 
 luci > applications  
-+ luci-app-ntpc - NTP配置  
 + luci-app-syncdial - 多拨  
   
 ### 删除：  
