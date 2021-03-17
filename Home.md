@@ -15,7 +15,7 @@ luci > applications
 + luci-app-syncdial - 多拨  
   
 ### 删除：  
-target-firmware  
+firmware-format  
 + 仅保留img  
 
 extra-packages  
